@@ -1,0 +1,7 @@
+torch
+torchvision
+transformers
+tqdm
+scikit-learn
+numpy
+pillow

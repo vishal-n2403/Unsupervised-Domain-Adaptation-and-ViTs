@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.pkl
+*.pt
+*.pth
+
+# --- Data ---
+data/Sentinel-1/
+data/Sentinel-2/
+data/*.zip
+data/*.tar.gz
+data/*.tar
+*.h5
+*.npy
+*.npz
+
+# --- Models ---
+models/*.pt
+models/*.pth
+models/*.bin
+
+# --- Logs & Checkpoints ---
+logs/
+runs/
+checkpoints/
+*.log
+
+# --- Jupyter / Colab ---
+*.ipynb_checkpoints
+*.ipynb
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- Virtual Environments ---
+.venv/
+env/
+venv/
